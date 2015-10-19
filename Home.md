@@ -8,16 +8,18 @@
 
 4. MongoTemplet详解
 
-5. 查询
+5. Select
 
-6. 插入
+6. Insert
 
-7. 更新
+7. Update
 
-8. 删除
+8. Delete
 
 9. Command
 
 10. Group
 
 11. Aggregate
+
+12. 扩展
