@@ -24,7 +24,6 @@
 * 将查询条件映射到mongodb collection column中
 * 将查询结果映射到对象中 
 
-例:
 ```xml
 <mapping id="model" class="test.mongodborm.Model">
 	<property column="_id" name="id" type="objectid"/>
@@ -47,7 +46,6 @@
 * find（查询多条列表）
 * distinct（去重查询）
 
-例:
 ```xml
 <select id="query" collection="test_sample">
 		<query class="java.util.Map">
@@ -88,7 +86,6 @@
 * update
 * findAndModify
 
-例:
 ```xml
 <update id="update" collection="test_sample">
 	<query class="test.mongodborm.Model$Child">
@@ -118,7 +115,6 @@
 * insert
 * insertBatch
 
-例:
 ```xml
 <insert id="insert" collection="test_sample">
 	<document mapping="model" />
@@ -136,7 +132,6 @@
 ```
 
 删除
-例:
 ```xml
 <delete id="delete" collection="test_sample">
 	<query class="java.util.Map">
