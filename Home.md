@@ -4,7 +4,7 @@
 
 2. [初始化ORM模块及配置详解](https://github.com/yuxiangping/mongodb-orm/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96ORM%E6%A8%A1%E5%9D%97%E5%8F%8A%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)
 
-3. MQL文件详解
+3. [MQL文件详解](https://github.com/yuxiangping/mongodb-orm/wiki/MQL%E6%96%87%E4%BB%B6%E8%AF%A6%E8%A7%A3)
 
 4. MongoTemplet详解
 
