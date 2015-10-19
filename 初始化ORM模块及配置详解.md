@@ -1,4 +1,4 @@
-### XML初始化
+### 1. XML初始化
 
 ```xml
 <bean id="mongoTemplet" class="com.mongodb.client.MongoClientTemplet">
@@ -7,15 +7,15 @@
             <property name="dataSource">
                 <bean class="com.mongodb.client.MongoDataSource">
                     <property name="nodeList" value="127.0.0.1:27017" />
-		    <property name="dbName" value="your db name" />
-		    <property name="userName" value="user name" />
-		    <property name="passWord" value="password" />
-		    <!-- 可使用默认值 -->
-		    <property name="connectionsPerHost" value="" />
-		    <property name="threadsAllowedToBlock" value="" />
-		    <property name="connectionTimeOut" value="" />
-		    <property name="maxRetryTime" value="" />
-		    <property name="socketTimeOut" value="" />
+                    <property name="dbName" value="your db name" />
+                    <property name="userName" value="user name" />
+                    <property name="passWord" value="password" />
+                    <!-- 可使用默认值 -->
+                    <property name="connectionsPerHost" value="" />
+                    <property name="threadsAllowedToBlock" value="" />
+                    <property name="connectionTimeOut" value="" />
+                    <property name="maxRetryTime" value="" />
+                    <property name="socketTimeOut" value="" />
                 </bean>
             </property>
             <property name="configLocations">
@@ -28,7 +28,7 @@
 </bean>
 ```
 
-### JavaBean初始化
+### 2. JavaBean初始化
 
 ```java
     try {
@@ -52,7 +52,7 @@
     }
 ```
 
-### MongoDataSource配置详解
+### 3. MongoDataSource配置详解
 
 * nodeList
 
