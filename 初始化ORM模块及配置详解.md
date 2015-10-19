@@ -39,6 +39,7 @@
       dataSource.setDbName("dbName");
       dataSource.setUserName("user");
       dataSource.setPassWord("password");
+      dataSource.init();
       factory.setDataSource(dataSource);
 
       Resource resource =  new ClassPathResource("mongo-mql.xml");    
