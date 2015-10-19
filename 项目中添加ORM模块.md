@@ -1,4 +1,4 @@
-1. 使用Maven依赖
+### 1. 使用Maven依赖
 
 ```xml
 <dependency>
@@ -8,7 +8,7 @@
 </dependency>
 ```
 
-2. lib中添加jar包
+### 2. lib中添加jar包
 
-拷贝 https://github.com/yuxiangping/mongodb-orm
+拷贝 https://github.com/yuxiangping/mongodb-orm <br/>
 目录下mongodb-orm.jar 到you project/WEB-INF/lib/ 目录下
